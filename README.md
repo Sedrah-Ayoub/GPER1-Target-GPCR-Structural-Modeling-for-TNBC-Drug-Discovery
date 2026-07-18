@@ -1,12 +1,12 @@
 # GPER1-Target: Structural Modeling and Virtual Screening of Selective Agonists for Triple-Negative Breast Cancer Therapeutics
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![AutoDock Vina 1.2.5](https://img.shields.io/badge/AutoDock%20Vina-1.2.5-orange.svg)](https://vina.scripps.edu/)
 [![AlphaFold2](https://img.shields.io/badge/AlphaFold2-ColabFold%20v1.5.5-informational.svg)](https://github.com/sokrypton/ColabFold)
 [![Status](https://img.shields.io/badge/status-active--research-brightgreen.svg)]()
 
-> **Repository maintained by Sedrah Ayoub 🤍**
+> **Repository maintained by Sedrah Ayoub **
 > Target: **GPER1 / GPR30** (G-protein coupled estrogen receptor 1) — UniProt **Q99527**
 > Indication: **Triple-Negative Breast Cancer (TNBC)**, ER⍺/PR/HER2-negative subtype
 
@@ -502,7 +502,7 @@ If this repository, its structural models, or its virtual screening results cont
 @misc{gper1_target_2026,
   title        = {GPER1-Target: Structural Modeling and Virtual Screening of
                    Selective Agonists for Triple-Negative Breast Cancer Therapeutics},
-  author       = {{Structural Oncology and Computational Pharmacology Group}},
+  author       = {{Sedrah Ayoub}},
   year         = {2026},
   howpublished = {\url{https://github.com/your-org/GPER1-Target}},
   note         = {Computational pipeline: AlphaFold2 (ColabFold v1.5.5),
@@ -512,8 +512,18 @@ If this repository, its structural models, or its virtual screening results cont
 
 ---
 
+
 ## 9. License & Disclaimer
 
-This repository is released under the **MIT License** (see `LICENSE`).
+This work is licensed under **CC BY 4.0** (Creative Commons Attribution 4.0
+International). You are free to share and adapt this material for any
+purpose, including commercially, provided appropriate credit is given.
+See `LICENSE` or https://creativecommons.org/licenses/by/4.0/ for full terms.
 
-**Research use disclaimer:** All binding affinities, Ki predictions, and structural refinement statistics presented in this repository are the output of *in silico* computational modeling and virtual screening protocols. These results are hypothesis-generating and require experimental validation (recombinant protein binding assays, cryo-EM/X-ray crystallography, cell-based pharmacology) prior to any translational or therapeutic interpretation. No compound described herein has undergone in vitro or in vivo testing as part of this repository, and nothing in this document constitutes medical or clinical guidance.
+**Research use disclaimer:** All binding affinities, Ki predictions, and
+structural refinement statistics presented in this repository are the
+output of *in silico* computational modeling and virtual screening
+protocols. These results are hypothesis-generating and require
+experimental validation prior to any translational or therapeutic
+interpretation.
+
