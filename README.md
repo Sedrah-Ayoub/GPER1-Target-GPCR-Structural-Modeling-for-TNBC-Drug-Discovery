@@ -6,7 +6,7 @@
 [![AlphaFold2](https://img.shields.io/badge/AlphaFold2-ColabFold%20v1.5.5-informational.svg)](https://github.com/sokrypton/ColabFold)
 [![Status](https://img.shields.io/badge/status-active--research-brightgreen.svg)]()
 
-> **Repository maintained by the Structural Oncology & Computational Pharmacology Group**
+> **Repository maintained by Sedrah Ayoub 🤍**
 > Target: **GPER1 / GPR30** (G-protein coupled estrogen receptor 1) — UniProt **Q99527**
 > Indication: **Triple-Negative Breast Cancer (TNBC)**, ER⍺/PR/HER2-negative subtype
 
